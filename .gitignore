@@ -1,0 +1,20 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境（这个很大，别人可以自己装）
+zupuagent/
+
+# 配置文件（可能有密码）
+config.py
+
+# 向量数据库（可以重新生成）
+*.faiss
+*.pkl
+genealogy_index/
+hf_cache/
+
+# 原始数据（敏感或太大）
+原始族谱数据/
+族谱数据识别后/
+data
